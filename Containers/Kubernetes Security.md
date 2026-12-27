@@ -77,6 +77,7 @@ kube-hunter --remote target.com
 
 - [Kubernetes Goat](https://madhuakula.com/kubernetes-goat/)
 - [HackTheBox - Kubernetes boxes](https://www.hackthebox.com)
+- [Pwned Labs](../Labs/Pwned%20Labs.md) - hosted Kubernetes and EKS attack labs (paid), with a free [Kubernetes attack cheat sheet](https://pwnedlabs.io/resources/kubernetes-attack-cheat-sheet)
 
 ## Cloud overlap
 
